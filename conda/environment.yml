@@ -1,0 +1,12 @@
+name: plantgeom_dev
+channels:
+  - conda-forge
+  - openalea3
+dependencies:
+  - python
+  - openalea.plantgl
+  - pyjuliacall
+  - jill
+  - pip
+  - pip:
+      - -e '..[test,dev,doc]'
