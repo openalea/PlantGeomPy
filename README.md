@@ -33,11 +33,12 @@ mamba activate plantgeom
 A minimal example:
 
 ```python
-from openalea.plantgeom import plantgeom
+from openalea.plantgeompy import plantgeom
 
 # plantgeom exposes the PlantGeom.jl API, e.g.:
 # mtg = plantgeom.read_opf("path/to/file.opf")
-# plantgeom.transform_mesh!(mtg)
+# transform_mesh = getattr(plantgeom, "transform_mesh!")
+# transform_mesh(mtg, plantgeom.rotate_z(0.1))
 ```
 
 See the [documentation](https://openalea.plantgeom.readthedocs.io/) for more examples.

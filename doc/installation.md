@@ -6,7 +6,7 @@ Although it relies on `Julia`, it is not mandatory to have `Julia` installed on 
 machine. The package will download the `Julia` binaries for you if it can't find it.
 
 ```bash
-mamba create -n plantgeom -c openalea3 -c conda-forge openalea.plantgeom
+mamba create -n plantgeom -c openalea3 -c conda-forge openalea.plantgeompy
 mamba activate plantgeom
 ```
 
@@ -16,8 +16,8 @@ Create a dedicated environment from the `conda/environment.yml` file (which inst
 package in editable mode with the `test`, `dev` and `doc` dependencies):
 
 ```bash
-git clone https://github.com/openalea/PlantGeom.git
-cd PlantGeom
+git clone https://github.com/openalea/PlantGeomPy.git
+cd PlantGeomPy
 mamba env create -f conda/environment.yml
 mamba activate plantgeom_dev
 ```

@@ -39,7 +39,7 @@ requirements:
 
 test:
   imports:
-    - openalea.plantgeom
+    - openalea.plantgeompy
   requires:
     {% for dep in test_deps %}
     - {{ dep }}

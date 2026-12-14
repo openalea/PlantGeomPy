@@ -9,10 +9,25 @@ from __future__ import annotations
 import shutil
 from importlib.metadata import PackageNotFoundError, version
 
-__all__ = ["__version__"]
+__all__ = [
+    "__version__",
+    "pgl_to_mesh",
+    "pgl_to_refmesh",
+    "pgl_to_geometry",
+    "mesh_to_pgl",
+    "refmesh_to_pgl",
+    "geometry_to_pgl",
+    "scene_to_meshes",
+    "scene_to_refmeshes",
+    "scene_to_geometries",
+    "meshes_to_scene",
+    "geometries_to_scene",
+    "mtg_to_meshes",
+    "register_geometry_converters",
+]
 
 try:
-    __version__ = version("openalea.plantgeom")
+    __version__ = version("openalea.plantgeompy")
 except PackageNotFoundError:
     # package is not installed
     pass
@@ -71,3 +86,20 @@ def load_julia_packages(*names):
     from juliacall import Main
 
     return Main.seval(script)
+
+
+from .interop import (  # noqa: E402
+    geometry_to_pgl,
+    geometries_to_scene,
+    mesh_to_pgl,
+    meshes_to_scene,
+    mtg_to_meshes,
+    pgl_to_geometry,
+    pgl_to_mesh,
+    pgl_to_refmesh,
+    refmesh_to_pgl,
+    register_geometry_converters,
+    scene_to_geometries,
+    scene_to_meshes,
+    scene_to_refmeshes,
+)

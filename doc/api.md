@@ -1,12 +1,12 @@
 # API reference
 
 ```{eval-rst}
-.. automodule:: openalea.plantgeom
+.. automodule:: openalea.plantgeompy
     :members:
     :undoc-members:
     :show-inheritance:
 
-.. automodule:: openalea.plantgeom.plantgeom
+.. automodule:: openalea.plantgeompy.interop
     :members:
     :undoc-members:
     :show-inheritance:

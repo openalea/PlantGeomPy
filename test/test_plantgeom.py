@@ -49,5 +49,6 @@ def test_mesh_transforms():
     opf = _sample_file("test", "files", "simple_plant.opf")
     mtg = plantgeom.read_opf(opf)
     n0 = plantgeom.nvertices(mtg)
-    plantgeom.transform_mesh!(mtg, plantgeom.rotate_z(0.1))
+    transform_mesh = getattr(plantgeom, "transform_mesh!")
+    transform_mesh(mtg, plantgeom.rotate_z(0.1))
     assert plantgeom.nvertices(mtg) == n0

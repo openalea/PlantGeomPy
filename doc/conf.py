@@ -3,7 +3,7 @@ import os
 import sys
 from importlib.metadata import metadata
 
-pkg_name = "plantgeom"
+pkg_name = "plantgeompy"
 meta = metadata("openalea." + pkg_name)
 release = meta.get("version")
 # for example take major/minor
