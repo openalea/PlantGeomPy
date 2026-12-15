@@ -6,11 +6,7 @@ openalea.plantgeom: Python wrapper around the Julia package PlantGeom.jl
 
 from __future__ import annotations
 
-import shutil
-from importlib.metadata import PackageNotFoundError, version
-
 __all__ = [
-    "__version__",
     "pgl_to_mesh",
     "pgl_to_refmesh",
     "pgl_to_geometry",
@@ -25,16 +21,6 @@ __all__ = [
     "mtg_to_meshes",
     "register_geometry_converters",
 ]
-
-try:
-    __version__ = version("openalea.plantgeompy")
-except PackageNotFoundError:
-    # package is not installed
-    pass
-
-# juliacall must be loaded after `_ensure_julia_installed()` is run,
-# so this import is in `load_julia_packages()`
-# from juliacall import Main
 
 
 # TODO: upstream this function or an alternative into juliacall

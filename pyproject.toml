@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools", "setuptools_scm"]
+requires = ["setuptools>=61", "setuptools_scm[toml]>=7"]
 build-backend = "setuptools.build_meta"
 
 # where your source lies if you followed src layout
@@ -46,7 +46,7 @@ classifiers = [
 
 # you can list here all dependencies that are pip-instalable, and that have a name identical to the one used by conda (to allow reuse of this list in meta.yaml)
 # If conda name is different, please do not declare the pip name, and declare conda name in the next section
-dependencies = ["juliacall"]
+dependencies = []
 
 [project.optional-dependencies]
 test = ["pytest", "nbmake"]
