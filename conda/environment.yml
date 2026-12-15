@@ -7,7 +7,6 @@ dependencies:
   - openalea.plantgl
   - openalea.multiscaletreegraphpy
   - pyjuliacall
-  - jill
   - pip
   - pip:
       - -e '..[test,dev,doc]'
