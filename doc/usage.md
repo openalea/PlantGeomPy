@@ -70,4 +70,4 @@ merged = mtg_to_meshes(g)
 registration manually and returns whether `openalea.multiscaletreegraphpy` was found;
 it is called automatically on import.
 
-See the [example notebook](examples/notebooks/example.ipynb) for a complete minimal run.
+See the [example notebook](notebooks/example.ipynb) for a complete minimal run.

@@ -10,7 +10,7 @@ Python wrapper around the Julia package PlantGeom.jl for everything 3D in plants
 installation
 usage
 api
-examples/notebooks/example.ipynb
+notebooks/example.ipynb
 ```
 
 ## Indices and tables
