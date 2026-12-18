@@ -17,11 +17,8 @@ source:
   path: ..
 
 build:
-  noarch: python
   number: 0
   preserve_egg_dir: True
-  entry_points:
-    - plantgeompy-install = openalea.plantgeompy.install:main
   script:
     - {{ PYTHON }} -m pip install . --no-deps --ignore-installed --no-build-isolation -vv
 
