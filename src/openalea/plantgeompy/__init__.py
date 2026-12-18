@@ -49,18 +49,27 @@ def load_julia_packages(*names):
     return Main.seval(script)
 
 
-from .interop import (  # noqa: E402
-    geometries_to_scene,
-    geometry_to_pgl,
-    mesh_to_pgl,
-    meshes_to_scene,
-    mtg_to_meshes,
-    pgl_to_geometry,
-    pgl_to_mesh,
-    pgl_to_refmesh,
-    refmesh_to_pgl,
-    register_geometry_converters,
-    scene_to_geometries,
-    scene_to_meshes,
-    scene_to_refmeshes,
+# Lazy loading to avoid importing juliacall
+_LAZY_INTEROP = (
+    "geometries_to_scene",
+    "geometry_to_pgl",
+    "mesh_to_pgl",
+    "meshes_to_scene",
+    "mtg_to_meshes",
+    "pgl_to_geometry",
+    "pgl_to_mesh",
+    "pgl_to_refmesh",
+    "refmesh_to_pgl",
+    "register_geometry_converters",
+    "scene_to_geometries",
+    "scene_to_meshes",
+    "scene_to_refmeshes",
 )
+
+
+def __getattr__(name):
+    if name in _LAZY_INTEROP:
+        from . import interop
+
+        return getattr(interop, name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

@@ -48,6 +48,9 @@ classifiers = [
 # If conda name is different, please do not declare the pip name, and declare conda name in the next section
 dependencies = []
 
+[project.scripts]
+plantgeompy-install = "openalea.plantgeompy.install:main"
+
 [project.optional-dependencies]
 test = ["pytest", "nbmake"]
 dev = ["pytest >=6", "pytest-cov >=3"]
