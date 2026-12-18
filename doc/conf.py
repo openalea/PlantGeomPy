@@ -3,7 +3,7 @@ import os
 import sys
 from importlib.metadata import metadata
 
-pkg_name = "plantgeompypy"
+pkg_name = "plantgeompy"
 meta = metadata("openalea." + pkg_name)
 release = meta.get("version")
 # for example take major/minor
@@ -116,7 +116,13 @@ latex_documents = [
 
 # -- Options for manual page output ---------------------------------------
 man_pages = [
-    (master_doc, "openalea.plantgeompy", "openalea.plantgeompy Documentation", [author], 1)
+    (
+        master_doc,
+        "openalea.plantgeompy",
+        "openalea.plantgeompy Documentation",
+        [author],
+        1,
+    )
 ]
 
 # -- Options for Texinfo output -------------------------------------------
