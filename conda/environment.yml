@@ -5,7 +5,7 @@ channels:
   - openalea3/label/rc
   - openalea3
 dependencies:
-  - python
+  - python=3.12
   - openalea.plantgl
   - openalea.multiscaletreegraphpy
   - pyjuliacall
