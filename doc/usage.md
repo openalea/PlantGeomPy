@@ -9,9 +9,9 @@ module to access the Julia's PlantGeom API:
 from openalea.plantgeompy import plantgeom
 
 # plantgeom exposes the PlantGeom.jl API, for instance:
-# mtg = plantgeom.read_opf("path/to/file.opf")
-# transform_mesh = getattr(plantgeom, "transform_mesh!")
-# transform_mesh(mtg, plantgeom.rotate_z(0.1))
+mtg = plantgeom.read_opf("path/to/file.opf")
+transform_mesh = getattr(plantgeom, "transform_mesh!")
+transform_mesh(mtg, plantgeom.rotate_z(0.1))
 ```
 
 ## Geometry interop with PlantGL
@@ -57,7 +57,7 @@ for vid in g.vertices():
 jroot = openalea_to_julia(g)
 
 # The Julia MTG can now be processed by PlantGeom.jl
-# ref_meshes = plantgeom.get_ref_meshes(jroot)
+ref_meshes = plantgeom.get_ref_meshes(jroot)
 
 # Julia MTG -> openalea MTG (geometry materialized as PlantGL shapes)
 g2 = julia_to_openalea(jroot)
